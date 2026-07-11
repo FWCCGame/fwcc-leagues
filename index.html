@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>FWCC Summer Leagues</title>
+  <meta name="theme-color" content="#114D0E" />
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body { background: #FBF9F3; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    #root { min-height: 100vh; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- ============================================================= -->
+  <!--  PASTE YOUR FIREBASE CONFIG BELOW (see the setup guide).       -->
+  <!--  You only edit THIS block — nothing else in this file.         -->
+  <!--  The databaseURL line is the important one; keep the quotes.   -->
+  <!-- ============================================================= -->
+  <script>
+    window.__FIREBASE_CONFIG__ = {
+      apiKey: "AIzaSyCC_136sG8xqPSzLKM-HDlLPXdZDKu9mBA",
+      authDomain: "fwcc-leagues.firebaseapp.com",
+      databaseURL: "https://fwcc-leagues-default-rtdb.europe-west1.firebasedatabase.app",
+      projectId: "fwcc-leagues",
+      appId: "1:587925708990:web:b2cb53c511b5e3bfcf7eef"
+    };
+  </script>
+  <!-- ============================================================= -->
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
